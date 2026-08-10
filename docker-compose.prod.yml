@@ -1,0 +1,64 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: prod_healthcare_mongodb
+    restart: always
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD}
+    volumes:
+      - prod_mongo_data:/data/db
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: prod_healthcare_qdrant
+    restart: always
+    volumes:
+      - prod_qdrant_data:/qdrant/storage
+
+  redis:
+    image: redis:alpine
+    container_name: prod_healthcare_redis
+    restart: always
+    volumes:
+      - prod_redis_data:/data
+
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+    container_name: prod_healthcare_backend
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      - ENV=production
+
+  ai_engine:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.ai_engine
+    container_name: prod_healthcare_ai_engine
+    restart: always
+    ports:
+      - "8001:8001"
+    environment:
+      - ENV=production
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.frontend
+    container_name: prod_healthcare_frontend
+    restart: always
+    ports:
+      - "80:3000"
+    environment:
+      - NODE_ENV=production
+
+volumes:
+  prod_mongo_data:
+  prod_qdrant_data:
+  prod_redis_data:

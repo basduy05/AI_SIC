@@ -1,0 +1,104 @@
+version: '3.8'
+
+services:
+  # 1. MongoDB Service
+  mongodb:
+    image: mongo:latest
+    container_name: healthcare_mongodb
+    restart: always
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME:-admin}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD:-secret_mongo_password}
+    volumes:
+      - mongo_data:/data/db
+
+  # 2. Qdrant Vector Database
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: healthcare_qdrant
+    restart: always
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  # 3. Redis Service (Cache & Message Broker)
+  redis:
+    image: redis:alpine
+    container_name: healthcare_redis
+    restart: always
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+  # 4. MinIO Service (S3 Compatible Object Storage)
+  minio:
+    image: minio/minio:latest
+    container_name: healthcare_minio
+    restart: always
+    command: server /data --console-address ":9001"
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: ${S3_ACCESS_KEY:-minio_admin}
+      MINIO_ROOT_PASSWORD: ${S3_SECRET_KEY:-minio_secret_password}
+    volumes:
+      - minio_data:/data
+
+  # 5. Backend FastAPI Core Service
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+    container_name: healthcare_backend
+    restart: always
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.example
+    depends_on:
+      - mongodb
+      - qdrant
+      - redis
+      - minio
+    volumes:
+      - ./apps/backend:/app
+
+  # 6. AI Engine Subsystem
+  ai_engine:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.ai_engine
+    container_name: healthcare_ai_engine
+    restart: always
+    ports:
+      - "8001:8001"
+    env_file:
+      - .env.example
+    volumes:
+      - ./apps/ai_engine:/app
+
+  # 7. Next.js Frontend Application
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.frontend
+    container_name: healthcare_frontend
+    restart: always
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env.example
+    depends_on:
+      - backend
+
+volumes:
+  mongo_data:
+  qdrant_data:
+  redis_data:
+  minio_data:

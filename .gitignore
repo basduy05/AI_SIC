@@ -1,0 +1,62 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+build/
+
+# Model weights & Large datasets
+apps/ai_engine/models_weights/*
+!apps/ai_engine/models_weights/.gitkeep
+data/raw/
+*.zip
+*.tar.gz
+
+# Environment variables
+.env
+.env.local
+
+# Logs and databases
+*.log
+*.sqlite
+mongo_data/
+qdrant_data/
+redis_data/
+minio_data/
+
+# IDE & OS files
+.DS_Store
+.idea/
+.vscode/

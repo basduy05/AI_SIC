@@ -1,0 +1,134 @@
+﻿symptom_en,symptom_vi,weight
+itching,ngứa,1
+skin_rash,phát ban da,3
+nodal_skin_eruptions,phát ban da hạch,4
+continuous_sneezing,hắt hơi liên tục,4
+shivering,run rẩy,5
+chills,ớn lạnh,3
+joint_pain,đau khớp,3
+stomach_pain,đau bụng,5
+acidity,tính axit,3
+ulcers_on_tongue,vết loét trên lưỡi,4
+muscle_wasting,lãng phí cơ bắp,3
+vomiting,nôn mửa,5
+burning_micturition,đốt cháy,6
+spotting_urination,đi tiểu ra máu,6
+fatigue,Mệt mỏi,4
+weight_gain,tăng cân,3
+anxiety,sự lo lắng,4
+cold_hands_and_feets,tay chân lạnh,5
+mood_swings,tâm trạng thất thường,3
+weight_loss,giảm cân,3
+restlessness,bồn chồn,5
+lethargy,hôn mê,2
+patches_in_throat,miếng dán ở cổ họng,6
+irregular_sugar_level,lượng đường không đều,5
+cough,ho,4
+high_fever,sốt cao,7
+sunken_eyes,mắt trũng,3
+breathlessness,khó thở,4
+sweating,đổ mồ hôi,3
+dehydration,mất nước,4
+indigestion,chứng khó tiêu,5
+headache,đau đầu,3
+yellowish_skin,da vàng,3
+dark_urine,nước tiểu sẫm màu,4
+nausea,buồn nôn,5
+loss_of_appetite,chán ăn,4
+pain_behind_the_eyes,đau sau mắt,4
+back_pain,đau lưng,3
+constipation,táo bón,4
+abdominal_pain,đau bụng,4
+diarrhoea,tiêu chảy,6
+mild_fever,sốt nhẹ,5
+yellow_urine,nước tiểu màu vàng,4
+yellowing_of_eyes,vàng mắt,4
+acute_liver_failure,suy gan cấp tính,6
+fluid_overload,quá tải chất lỏng,6
+swelling_of_stomach,sưng bụng,7
+swelled_lymph_nodes,hạch bạch huyết sưng lên,6
+malaise,tình trạng khó chịu,6
+blurred_and_distorted_vision,tầm nhìn mờ và méo mó,5
+phlegm,đờm,5
+throat_irritation,kích ứng họng,4
+redness_of_eyes,đỏ mắt,5
+sinus_pressure,áp lực xoang,4
+runny_nose,sổ mũi,5
+congestion,sự tắc nghẽn,5
+chest_pain,đau ngực,7
+weakness_in_limbs,yếu ở tứ chi,7
+fast_heart_rate,nhịp tim nhanh,5
+pain_during_bowel_movements,đau khi đi tiêu,5
+pain_in_anal_region,đau vùng hậu môn,6
+bloody_stool,phân đẫm máu,5
+irritation_in_anus,kích thích ở hậu môn,6
+neck_pain,đau cổ,5
+dizziness,chóng mặt,4
+cramps,chuột rút,4
+bruising,bầm tím,4
+obesity,béo phì,4
+swollen_legs,sưng chân,5
+swollen_blood_vessels,mạch máu bị sưng,5
+puffy_face_and_eyes,mặt và mắt sưng húp,5
+enlarged_thyroid,tuyến giáp phì đại,6
+brittle_nails,móng giòn,5
+swollen_extremeties,sưng tấy tứ chi,5
+excessive_hunger,đói quá mức,4
+extra_marital_contacts,quan hệ hôn nhân thêm,5
+drying_and_tingling_lips,môi khô và ngứa ran,4
+slurred_speech,nói ngọng,4
+knee_pain,đau đầu gối,3
+hip_joint_pain,đau khớp hông,2
+muscle_weakness,yếu cơ,2
+stiff_neck,cổ cứng,4
+swelling_joints,sưng khớp,5
+movement_stiffness,độ cứng chuyển động,5
+spinning_movements,chuyển động quay,6
+loss_of_balance,mất thăng bằng,4
+unsteadiness,sự không vững vàng,4
+weakness_of_one_body_side,điểm yếu của một bên cơ thể,4
+loss_of_smell,mất mùi,3
+bladder_discomfort,khó chịu bàng quang,4
+foul_smell_ofurine,mùi hôi của nước tiểu,5
+continuous_feel_of_urine,cảm giác liên tục của nước tiểu,6
+passage_of_gases,khí đi qua,5
+internal_itching,ngứa bên trong,4
+toxic_look_(typhos),cái nhìn độc hại (typhos),5
+depression,trầm cảm,3
+irritability,khó chịu,2
+muscle_pain,đau cơ,2
+altered_sensorium,cảm biến bị thay đổi,2
+red_spots_over_body,đốm đỏ trên cơ thể,3
+belly_pain,đau bụng,4
+abnormal_menstruation,kinh nguyệt bất thường,6
+dischromic_patches,các mảng màu khác nhau,6
+watering_from_eyes,chảy nước mắt,4
+increased_appetite,tăng sự thèm ăn,5
+polyuria,đa niệu,4
+family_history,lịch sử gia đình,5
+mucoid_sputum,đờm nhầy,4
+rusty_sputum,đờm rỉ sét,4
+lack_of_concentration,thiếu tập trung,3
+visual_disturbances,rối loạn thị giác,3
+receiving_blood_transfusion,được truyền máu,5
+receiving_unsterile_injections,được tiêm thuốc không vô trùng,2
+coma,hôn mê,7
+stomach_bleeding,chảy máu dạ dày,6
+distention_of_abdomen,bụng chướng,4
+history_of_alcohol_consumption,lịch sử uống rượu,5
+fluid_overload,quá tải chất lỏng,4
+blood_in_sputum,đờm có máu,5
+prominent_veins_on_calf,tĩnh mạch nổi rõ trên bắp chân,6
+palpitations,đánh trống ngực,4
+painful_walking,đi bộ đau đớn,2
+pus_filled_pimples,mụn đầy mủ,2
+blackheads,mụn đầu đen,2
+scurring,đang chạy nhốn nháo,2
+skin_peeling,lột da,3
+silver_like_dusting,bạc như phủi bụi,2
+small_dents_in_nails,vết lõm nhỏ trên móng tay,2
+inflammatory_nails,móng tay bị viêm,2
+blister,mụn rộp,4
+red_sore_around_nose,vết đỏ quanh mũi,2
+yellow_crust_ooze,rỉ ra lớp vỏ màu vàng,3
+prognosis,tiên lượng,5
