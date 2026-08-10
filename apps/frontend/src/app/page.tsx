@@ -1,11 +1,28 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { HeartPulse, Stethoscope, MessageSquare, History, Settings, ShieldAlert } from 'lucide-react';
 import { ChatBox } from '../components/chat/ChatBox';
 import { SymptomList } from '../components/dashboard/SymptomList';
 
 export default function Home() {
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) {
+    return (
+      <div className="flex h-screen bg-slate-950 text-slate-100 items-center justify-center">
+        <div className="flex items-center gap-3 text-sky-400 text-sm font-medium animate-pulse">
+          <HeartPulse className="w-6 h-6 animate-spin text-emerald-400" />
+          <span>Đang tải giao diện Bác Sĩ AI...</span>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="flex h-screen bg-slate-950 text-slate-100 overflow-hidden">
       {/* Left Sidebar Navigation */}
@@ -63,3 +80,4 @@ export default function Home() {
     </div>
   );
 }
+

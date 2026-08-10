@@ -28,7 +28,7 @@ export const MessageItem: React.FC<MessageItemProps> = ({ message }) => {
           <span className="font-semibold text-slate-300">
             {isAssistant ? 'Bác Sĩ AI (Multimodal Agent)' : 'Bạn'}
           </span>
-          <span className="text-[10px] text-slate-500">{message.timestamp}</span>
+          <span className="text-[10px] text-slate-500" suppressHydrationWarning>{message.timestamp}</span>
         </div>
 
         <div className="whitespace-pre-wrap">{message.content}</div>
