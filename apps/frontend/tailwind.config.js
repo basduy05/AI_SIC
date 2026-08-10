@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  darkMode: 'class',
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -8,19 +9,23 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        medical: {
-          50: '#f0f9ff',
-          100: '#e0f2fe',
-          500: '#0284c7',
-          600: '#0369a1',
-          700: '#075985',
-          900: '#0c4a6e',
+        brand: {
+          50: '#f0fdfa',
+          100: '#ccfbf1',
+          500: '#14b8a6',
+          600: '#0d9488',
+          700: '#0f766e',
+          900: '#134e4a',
         },
-        slate: {
-          850: '#151e2e',
-          900: '#0f172a',
-          950: '#080d1a',
+        medical: {
+          blue: '#0284c7',
+          emerald: '#059669',
+          amber: '#d97706',
+          rose: '#e11d48',
         }
+      },
+      fontFamily: {
+        sans: ['Be Vietnam Pro', 'Inter', 'sans-serif'],
       },
       animation: {
         'pulse-fast': 'pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite',
