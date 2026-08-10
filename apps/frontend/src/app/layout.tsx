@@ -1,4 +1,5 @@
 import React from 'react';
+import './globals.css';
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   return (
