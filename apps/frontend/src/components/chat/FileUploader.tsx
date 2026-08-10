@@ -46,22 +46,22 @@ export const FileUploader: React.FC<FileUploaderProps> = ({ onFileSelected }) =>
       {!selectedFile ? (
         <label
           htmlFor="medical-file-upload"
-          className="flex items-center gap-2 px-3 py-1.5 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 text-slate-300 rounded-lg text-xs font-medium cursor-pointer transition-all"
+          className="flex items-center gap-2 px-3.5 py-2 bg-slate-100/80 hover:bg-sky-50 border border-slate-200 hover:border-sky-300 text-slate-700 hover:text-sky-700 rounded-xl text-xs font-semibold cursor-pointer transition-all shadow-2xs"
         >
-          <UploadCloud className="w-4 h-4 text-sky-400" />
+          <UploadCloud className="w-4 h-4 text-sky-600" />
           <span>Upload PDF/Ảnh xét nghiệm</span>
         </label>
       ) : (
-        <div className="flex items-center gap-2 px-3 py-1 bg-sky-950/60 border border-sky-600/40 rounded-lg text-xs text-sky-200">
-          <FileText className="w-4 h-4 text-sky-400" />
-          <span className="max-w-[120px] truncate">{selectedFile.name}</span>
+        <div className="flex items-center gap-2 px-3 py-1.5 bg-sky-50 border border-sky-200 rounded-xl text-xs text-sky-800 shadow-sm">
+          <FileText className="w-4 h-4 text-sky-600" />
+          <span className="max-w-[120px] truncate font-medium">{selectedFile.name}</span>
 
           {previewUrl && (
             <a
               href={previewUrl}
               target="_blank"
               rel="noreferrer"
-              className="text-sky-400 hover:text-sky-300 p-0.5"
+              className="text-sky-600 hover:text-sky-800 p-0.5"
               title="Xem ảnh"
             >
               <Eye className="w-3.5 h-3.5" />
@@ -71,7 +71,7 @@ export const FileUploader: React.FC<FileUploaderProps> = ({ onFileSelected }) =>
           <button
             onClick={clearFile}
             type="button"
-            className="text-slate-400 hover:text-rose-400 p-0.5"
+            className="text-slate-400 hover:text-rose-600 p-0.5"
           >
             <X className="w-3.5 h-3.5" />
           </button>

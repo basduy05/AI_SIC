@@ -25,14 +25,14 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({ onAudioRecorded })
   };
 
   return (
-    <div className="flex items-center gap-3 bg-slate-900/80 border border-slate-700/60 p-2.5 rounded-xl backdrop-blur-md">
+    <div className="flex items-center gap-3 bg-slate-100/80 border border-slate-200 p-1.5 rounded-xl">
       {!isRecording ? (
         <button
           onClick={startRecording}
           type="button"
-          className="flex items-center gap-2 px-3 py-1.5 bg-rose-600/20 text-rose-400 hover:bg-rose-600/30 border border-rose-500/40 rounded-lg text-xs font-medium transition-all"
+          className="flex items-center gap-2 px-3.5 py-1.5 bg-rose-50 text-rose-600 hover:bg-rose-100 border border-rose-200 rounded-lg text-xs font-semibold transition-all shadow-2xs"
         >
-          <Mic className="w-4 h-4 animate-pulse" />
+          <Mic className="w-4 h-4 text-rose-500 animate-pulse" />
           <span>Ghi âm giọng nói</span>
         </button>
       ) : (
@@ -40,14 +40,14 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({ onAudioRecorded })
           <button
             onClick={handleStop}
             type="button"
-            className="flex items-center gap-2 px-3 py-1.5 bg-rose-600 text-white hover:bg-rose-700 rounded-lg text-xs font-medium transition-all shadow-lg shadow-rose-900/40 animate-pulse"
+            className="flex items-center gap-2 px-3 py-1.5 bg-rose-600 text-white hover:bg-rose-700 rounded-lg text-xs font-semibold transition-all shadow-md shadow-rose-500/30 animate-pulse"
           >
             <Square className="w-3.5 h-3.5 fill-current" />
             <span>Dừng ({formatTime(recordingTime)})</span>
           </button>
 
           {/* Audio Waveform Effect */}
-          <div className="flex items-center gap-1 h-4">
+          <div className="flex items-center gap-1 h-4 px-1">
             <span className="w-1 h-full bg-rose-500 rounded-full animate-wave" style={{ animationDelay: '0ms' }} />
             <span className="w-1 h-full bg-rose-500 rounded-full animate-wave" style={{ animationDelay: '150ms' }} />
             <span className="w-1 h-full bg-rose-500 rounded-full animate-wave" style={{ animationDelay: '300ms' }} />
@@ -57,7 +57,7 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({ onAudioRecorded })
       )}
 
       {audioUrl && !isRecording && (
-        <div className="flex items-center gap-2 text-xs text-sky-400">
+        <div className="flex items-center gap-2 text-xs text-sky-700">
           <Volume2 className="w-4 h-4" />
           <audio src={audioUrl} controls className="h-6 w-36" />
         </div>

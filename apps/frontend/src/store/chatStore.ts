@@ -21,7 +21,7 @@ export const useChatStore = create<ChatState>((set) => ({
       id: 'welcome-msg',
       role: 'assistant',
       content: 'Xin chào! Tôi là Trợ Lý Y Tế AI Đa Phương Thức. Bạn có thể mô tả triệu chứng bằng **Văn Bản**, **Giọng Nói** hoặc **Tải lên Tờ Xét Nghiệm/PDF** để tôi phân tích sơ bộ.',
-      timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
+      timestamp: '10:00 AM',
       analysis: {
         symptoms: ['Sốt nhẹ', 'Đau đầu sơ bộ'],
         riskLevel: 'LOW',
